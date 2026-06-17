@@ -1,0 +1,3 @@
+Chọn: Prompt 2
+Lý do lựa chọn:
+Prompt 2 tốt hơn vì mô tả rõ mục tiêu, cách thực hiện và kết quả mong muốn. Prompt yêu cầu cụ thể chuyển đổi từ vòng lặp for sang Java Stream API, đồng thời yêu cầu giải thích lý do tối ưu. Điều này giúp AI hiểu chính xác nhiệm vụ và tạo ra kết quả phù hợp với nhu cầu "code ngắn gọn và dễ bảo trì hơn".
